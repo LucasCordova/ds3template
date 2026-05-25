@@ -61,21 +61,23 @@ A **Service Level Agreement** is a written promise the triad makes about *how fa
 
 ## Definition of Ready (PBI)
 
-A PBI is ready to be pulled when it has:
+A PBI is ready to be pulled out of `Backlog` and moved into `Create` when it has:
 
 - A one-sentence hypothesis or user story.
 - A named **Create**, **Observe**, **Analyze** triple.
 - A milestone tag (`M1-proposal`, `M2-data-summary`, `M3-poster-draft`, `M4-writeup-draft`, `M5-final`, `infra`, `ethics`).
 - A T-shirt size estimate (S, M, L, XL).
+- WIP slack on the board: `Create + Observe + Analyze` is below the team's WIP cap (owners + 1).
 
 ## Definition of Done (PBI)
 
-A PBI is done when:
+A PBI is done, and may be moved from `Analyze` into `Done`, when:
 
 - The Create artifact is in the repo or linked from the issue.
-- The Observe results are recorded in the iteration review for that week.
-- The Analyze writeup names a next step.
-- A peer PO has either signed off in `#<project>-studio` or filed a Studio Critique.
+- The Observe results are recorded somewhere referenceable (notebook output, processed dataset, draft results section).
+- The Analyze writeup names a next step (continue, pivot, kill, or decompose into new PBIs).
+- A peer PO has either signed off in `#<project>-studio` or filed a Studio Critique covering it.
+- The card is linked under *Completed PBIs* in the next Iteration Review in `README.md`.
 
 ## Context map
 
