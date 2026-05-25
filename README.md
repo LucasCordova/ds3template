@@ -13,7 +13,6 @@
 | GitHub repo | <link to this repo> |
 | GitHub Projects board | <link> |
 | Discord category | `#<project>-*` |
-| Class Discord server | https://discord.gg/RjkTUqzuch |
 | Instructor / Sponsor | Lucas Cordova (`LucasCordova` on GitHub, lpcordova@willamette.edu) |
 
 ## What this repo contains
